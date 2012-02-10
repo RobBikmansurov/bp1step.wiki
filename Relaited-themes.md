@@ -1,0 +1,1 @@
+http://nytimes.github.com/ice/ - скрипт, показывающий авторов изменений в редакторе tinyMCE или WP GPL2
