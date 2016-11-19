@@ -1,3 +1,5 @@
+    sudo -u postgres psql
+
 # PostgreSQL
 
     create user bp1step with password 'password';
